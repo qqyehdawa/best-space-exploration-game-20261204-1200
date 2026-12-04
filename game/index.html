@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星图远航 Starlight Voyage</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #050914;
+    color: #e8f0ff;
+    font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .wrap {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 18px 0 28px;
+  }
+  h1 {
+    margin: 0 0 4px;
+    font-size: 26px;
+    color: #ffd76a;
+  }
+  h1 span {
+    color: #78c8ff;
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 10px;
+  }
+  p {
+    margin: 4px 0 14px;
+    color: #9fb4d8;
+    font-size: 14px;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #050914;
+    border: 1px solid #22345e;
+    border-radius: 8px;
+    cursor: crosshair;
+  }
+  .help {
+    margin-top: 12px;
+    color: #9fb4d8;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .help b { color: #cfe0ff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>星图远航 <span>STARLIGHT VOYAGE</span></h1>
+  <p>一局原创 2D 太空探索游戏：驾驶飞船穿越星图，发现七颗行星，采集星尘水晶，穿过小行星带时小心船体。</p>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div class="help">
+    <b>WASD / 方向键</b> 推进 · <b>鼠标点击</b> 设定航向或扫描行星 · 靠近行星按 <b>E</b> 采集 ·
+    <b>P</b> 暂停 · <b>R</b> 重开 · <b>M</b> 静音<br>
+    截图摆拍：<b>?shot=launch</b> 出发 · <b>?shot=planet</b> 降落采集 · <b>?shot=discovery</b> 发现日志 · <b>?shot=hazard</b> 小行星带
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
